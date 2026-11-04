@@ -144,5 +144,3 @@ Skipped Windows tests are reported as skipped; they are never converted into pas
 - [Testing](docs/TESTING.md)
 - [macOS limitations](docs/MACOS-LIMITATIONS.md)
 - [Contributing](CONTRIBUTING.md)
-#   D i v e r W i n  
- 
